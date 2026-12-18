@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vegard Iglebæk – portefølje</title>
+<meta name="description" content="Eksempler på kompetanse- og organisasjonsutvikling: læring, ledelse og kultur, rekruttering, formidling og KI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="plank"></div>
+
+<header class="wrap topbar">
+  <a class="name" href="./">Vegard Iglebæk</a>
+  <nav aria-label="Kontakt" class="contact">
+    <a href="https://www.linkedin.com/in/vegardig/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://vegardig.medium.com/" target="_blank" rel="noopener">Artikler på Medium</a>
+  </nav>
+</header>
+<svg class="wrap rule" aria-hidden="true" viewBox="0 0 1120 12" preserveAspectRatio="none"><path d="M2 7 C 180 3, 360 10, 560 6 S 930 3, 1118 7" fill="none" stroke="#3A3530" stroke-width="2" stroke-linecap="round"/></svg>
+
+<main>
+  <div id="oversikt">
+    <section class="wrap hero">
+      <div class="hero-text">
+        <span class="kicker">Kompetanse- og organisasjonsutvikling</span>
+        <h1>Læring som fester seg</h1>
+        <p class="lead">Jeg hjelper folk og organisasjoner å lære, samarbeide og å lykkes med nye ting</p>
+      </div>
+      <div class="hero-note">
+        <div class="sketch bubble"><p>Gode spørsmål,<br>eksperimenter og praktisk læring</p></div>
+        <svg class="arrow" aria-hidden="true" width="120" height="70" viewBox="0 0 120 70"><path d="M100 6 C 80 40, 50 52, 14 58" fill="none" stroke="#3A3530" stroke-width="2" stroke-linecap="round"/><path d="M26 48 L 13 58 L 28 64" fill="none" stroke="#3A3530" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+
+    <section class="wrap cases" aria-label="Eksempler">
+      <nav aria-label="Velg tema" class="filters" id="filters"></nav>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+  </div>
+
+  <section class="wrap detail" id="detalj" aria-labelledby="d-title" hidden>
+    <div class="detail-inner">
+      <a class="mono-link" href="#" id="d-back">← Tilbake til oversikten</a>
+      <span class="label" id="d-cat"></span>
+      <h1 id="d-title"></h1>
+      <span class="place" id="d-place"></span>
+      <figure id="d-fig" hidden>
+        <img id="d-gif" alt="">
+        <figcaption id="d-cap"></figcaption>
+      </figure>
+      <p class="d-lead" id="d-lead"></p>
+      <p class="d-body" id="d-body"></p>
+      <ul class="d-tools" id="d-tools" hidden></ul>
+      <div class="d-links" id="d-links"></div>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

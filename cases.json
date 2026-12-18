@@ -1,0 +1,363 @@
+{
+  "kategorier": [
+    {
+      "id": "laering",
+      "navn": "Læring"
+    },
+    {
+      "id": "ledelse",
+      "navn": "Ledelse og kultur"
+    },
+    {
+      "id": "rekruttering",
+      "navn": "Rekruttering"
+    },
+    {
+      "id": "formidling",
+      "navn": "Formidling"
+    },
+    {
+      "id": "ki",
+      "navn": "KI"
+    }
+  ],
+  "eksempler": [
+    {
+      "id": "streik",
+      "utvalgt": true,
+      "kategorier": [
+        "laering",
+        "ki"
+      ],
+      "tittel": "Streikeøvelse",
+      "ingress": "Opplæring i et digitalt streikeverktøy med video og KI-chat",
+      "sted": "Unio, via CoWork · 2025–2026",
+      "tekst": "Jeg kartla behov, lagde konseptet og videoer som både forteller en historie og viser hvordan verktøyet brukes. Grupper på 70 og 200 deltakere lærte ved å gjøre, i eget tempo.",
+      "lenke": "https://www.cowork.no/project/streikeverktoy",
+      "lenketekst": "Les om prosjektet"
+    },
+    {
+      "id": "kor",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse"
+      ],
+      "tittel": "Lunsjkor",
+      "ingress": "Sosiale eksperimenter kan avdekke skjulte talenter og bygge kultur",
+      "sted": "Story House Egmont",
+      "tekst": "Ukentlig korøvelse og puslespill ved kaffemaskinene koblet kolleger på tvers av avdelinger og brøytet veien for nye samarbeid.",
+      "lenke": "https://vegardig.medium.com/organisasjonsutvikling-gjennom-m%C3%A5lrettet-eksperimentering-634d3fa2cd0c",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "survey",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse"
+      ],
+      "tittel": "Forvandlinger",
+      "ingress": "Medarbeiderundersøkelsen ble til en samtale om lederskap",
+      "sted": "Story House Egmont",
+      "tekst": "Jeg gjorde resultatene om til samtaler om lederatferd vi ville ha mer av. Det sendte et tydelig signal til gode ledere. Artikkelen spredte seg på LinkedIn.",
+      "lenke": "https://vegardig.medium.com/lederatferd-som-motiverer-2419a5da6224",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "tegn",
+      "utvalgt": false,
+      "kategorier": [
+        "formidling"
+      ],
+      "tittel": "Strategi-tegneserie",
+      "ingress": "Direktørens allmøtetale ble tegneserie for 300 ansatte",
+      "sted": "Story House Egmont · 2017",
+      "tekst": "Mange strevde med å forstå strategien. Tegneserien ga «aha, nå skjønner jeg det», og tegningene dukket opp igjen som felles referansepunkt.",
+      "lenke": "https://vegardig.medium.com/hva-er-strategien-v%C3%A5r-egentlig-fef168e406be",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "plastelina",
+      "utvalgt": false,
+      "kategorier": [
+        "rekruttering"
+      ],
+      "tittel": "Intervju-plastelina",
+      "ingress": "Intervjuteknikk utforsket kandidaters møte med uforutsigbarhet",
+      "sted": "CoWork · 2024",
+      "tekst": "Jeg ledet rekrutteringen av to frontendere: 160 søkere, sju intervjuer, to ansatt. Metoden spilte på kandidatens styrker, åpenhet og samarbeidsevne.",
+      "lenke": "https://www.kode24.no/artikkel/dro-fram-plastelina-pa-jobbintervjuet-forst-var-det-stille-i-rommet/81977752",
+      "lenketekst": "Les saken i Kode24"
+    },
+    {
+      "id": "forside",
+      "utvalgt": true,
+      "kategorier": [
+        "laering"
+      ],
+      "tittel": "Forandring fryder",
+      "ingress": "50 redaksjonelle kolleger redesignet hverandres magasinforsider",
+      "sted": "Story House Egmont · 2017",
+      "tekst": "Kompetanseutviklingen manglet nytenkning. Etter økten gikk flere tilbake til redaksjonene sine og endret forsidene.",
+      "lenke": "https://vegardig.medium.com/kollegamagi-99ecb1867a40",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "apendag",
+      "utvalgt": false,
+      "kategorier": [
+        "rekruttering"
+      ],
+      "tittel": "Aktivisering",
+      "ingress": "Doblet antallet deltakere på rekrutteringsdag i idrettsklubb",
+      "sted": "Holmlia Sportsklubb · 2024–2026",
+      "tekst": "Sammen med to ildsjeler lagde jeg en løype som dultet barna innom minst halvparten av tilbudene. Idrettsgrenene og korpset meldte om økt rekruttering etterpå.",
+      "lenke": "https://uxnorge.no/sett-retning-gi-frihet-mal-effekt/",
+      "lenketekst": "Les saken hos UX Norge"
+    },
+    {
+      "id": "kiverksted",
+      "utvalgt": true,
+      "kategorier": [
+        "ki"
+      ],
+      "tittel": "KI-eksperimenter",
+      "ingress": "Små prototyper for delt forståelse og rask læring",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Fem små verktøy jeg har laget for å utforske potensialet i KI.",
+      "verktoy": [
+        {
+          "navn": "Rekrutteringsguide",
+          "lenke": "https://rekruttering-murex.vercel.app/"
+        },
+        {
+          "navn": "Hverdagslogg",
+          "lenke": "https://hverdagslogg.vercel.app"
+        },
+        {
+          "navn": "Kompetansekompasset",
+          "lenker": [
+            {
+              "tekst": "NITO",
+              "lenke": "https://kompetansekompasset.vercel.app/"
+            },
+            {
+              "tekst": "Tolletaten",
+              "lenke": "https://kompetanseror.vercel.app/"
+            }
+          ]
+        },
+        {
+          "navn": "beslutte.no",
+          "lenke": "https://beslutte.no"
+        },
+        {
+          "navn": "Innholdssjekk",
+          "lenke": "https://syreteksten.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "onboarding",
+      "utvalgt": false,
+      "kategorier": [
+        "laering"
+      ],
+      "tittel": "Nyansatte som bidragsytere",
+      "ingress": "Onboarding som spør hva de nye har med seg, ikke «slik gjør vi det her»",
+      "sted": "Story House Egmont · 2020",
+      "tekst": "Jeg redesignet onboardingdagen med vekt på deltakernes styrker og erfaringsdeling. Evalueringen ga 4,43 av 5.",
+      "lenke": "https://vegardig.medium.com/hvordan-onboarde-nye-kolleger-8e9f0635affd",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "sammen",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse"
+      ],
+      "tittel": "Sammen hver for seg",
+      "ingress": "Daglige 15-minutterspauser og digitale treff de første pandemiukene",
+      "sted": "Story House Egmont · 2020",
+      "tekst": "Da pandemien traff, improviserte vi digitale møteplasser. De uformelle treffene ble også testarena for de formelle møtene.",
+      "lenke": "https://vegardig.medium.com/sammen-hver-for-seg-73b1fc7950d3",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "strikk",
+      "utvalgt": false,
+      "kategorier": [
+        "laering"
+      ],
+      "tittel": "Strikkernes hemmelige liv",
+      "ingress": "Workshops med strikke-entusiaster avdekket behov og motivasjon",
+      "sted": "Story House Egmont · 2017",
+      "tekst": "Intervjuer, visuelle metoder og LEGO ga ny innsikt i målgruppen. ",
+      "lenke": "https://medium.com/egmontno/hvordan-oppdage-ukjente-og-udekkede-behov-hos-m%C3%A5lgruppene-v%C3%A5re-bea1f629fbf1",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "pecha",
+      "utvalgt": false,
+      "kategorier": [
+        "laering"
+      ],
+      "tittel": "Pecha Kucha i lunsjen",
+      "ingress": "12 korte foredrag som ble et nytt delingsritual",
+      "sted": "Story House Egmont · 2015–2016",
+      "tekst": "Vi coachet foredragsholderne og justerte formatet underveis. Flere avdelinger startet egne delingsritualer.",
+      "lenke": "https://vegardig.medium.com/kunnskapsdeling-pr%C3%B8v-pecha-kucha-6a81f032775e",
+      "lenketekst": "Les historien"
+    },
+    {
+      "id": "studenter",
+      "utvalgt": true,
+      "kategorier": [
+        "laering"
+      ],
+      "tittel": "Studenter redesignet fadderuka",
+      "ingress": "100 studenter prototypet og testet på én dag",
+      "sted": "Høyskolen Kristiania · 2024–2025",
+      "tekst": "Én dag med design thinking: avgrense problemet, intervjue, prototype og teste. Oppdraget ble tredoblet året etter.",
+      "lenke": "https://www.cowork.no/blogg/se-verden-med-nye-oyne",
+      "lenketekst": "Les historien",
+      "video": "https://www.veed.io/view/62b77874-cffb-4f67-9d22-4dcb12717246",
+      "gif": "bilder/hr-studenter.gif",
+      "gifTekst": "Utdrag fra videoen: 100 studenter, tegn en sykkel, følelser i plastelina og rask prototyping."
+    },
+    {
+      "id": "lederprogram",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse"
+      ],
+      "tittel": "\"Hjemmesnekret\" lederprogram",
+      "ingress": "Eierskapet øker når målgruppen selv påvirker utviklingen",
+      "sted": "Egmont Publishing · 2015",
+      "tekst": "Vi utviklet lederprogrammet \"Ny som leder2 sammen med målgruppen og en konsulent fra AS3, leverandøren av programmet. Arbeidsmåten styrket deltakernes tillit til utformingen av programmet og bidro til positiv jungeltelegraf som resulterte i mange søkere. \n\nTo av tre deltakere var svært fornøyde etter fullført program."
+    },
+    {
+      "id": "direkten",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse",
+        "formidling"
+      ],
+      "tittel": "Direktør på direkten",
+      "ingress": "30 minutter live-sending med toppledere økte tilliten",
+      "sted": "Story House Egmont · 2022",
+      "tekst": "En digital møteserie der toppledere ble utfordret på strategi. Det ga mer åpenhet om prioriteringer og beslutninger."
+    },
+    {
+      "id": "jul",
+      "utvalgt": false,
+      "kategorier": [
+        "ledelse"
+      ],
+      "tittel": "Julebord på skjerm",
+      "ingress": "70 % av de ansatte så en times livesending etter ett år med hjemmekontor",
+      "sted": "Story House Egmont · 2020",
+      "tekst": "Jeg lagde konseptet for livesending for å anerkjenne innsats, samarbeid og resultater. Bredt, digitalt engasjement blant medarbeiderne."
+    },
+    {
+      "id": "basket",
+      "utvalgt": false,
+      "kategorier": [
+        "rekruttering"
+      ],
+      "tittel": "Basketball-bonanza",
+      "ingress": "Etablerte basketball som ny idrettsgren",
+      "sted": "Holmlia Sportsklubb · 2025–2026",
+      "tekst": "Jeg rekrutterte spillere, trenere og styremedlemmer for å starte basket som ny idrett i klubben. 100 spillere rekruttert (8 til 55 år) fra begge kjønn.",
+      "lenke": "https://holmliasport.no/basketball",
+      "lenketekst": "Se mer"
+    },
+    {
+      "id": "smidig",
+      "utvalgt": false,
+      "kategorier": [
+        "formidling"
+      ],
+      "tittel": "Smidig uten tåkeprat",
+      "ingress": "Ti korte videoer som avmystifiserte nye samarbeidsformer",
+      "sted": "Story House Egmont · 2021",
+      "tekst": "Episodene brukte eksempler fra vår egen arbeidshverdag. Flere team som hadde sittet på gjerdet, begynte å jobbe på nye måter.",
+      "lenke": "https://www.linkedin.com/feed/update/urn:li:activity:6731487733430136832/",
+      "lenketekst": "Se en episode"
+    },
+    {
+      "id": "kravprofil",
+      "utvalgt": false,
+      "kategorier": [
+        "ki",
+        "rekruttering"
+      ],
+      "tittel": "Rekrutteringsguide",
+      "ingress": "Veiviser som hjelper ledere å sette kravene til en kandidat",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Fire steg: behovet, oppgavene, kravene og erfaringen du ønsker. Del utkastet med en kollega.",
+      "lenke": "https://rekruttering-murex.vercel.app/",
+      "lenketekst": "Prøv veiviseren"
+    },
+    {
+      "id": "hverdagslogg",
+      "utvalgt": false,
+      "kategorier": [
+        "ki"
+      ],
+      "tittel": "Hverdagslogg",
+      "ingress": "Forstå egen drivkraft og hindre i hverdagen: en app for å logge humør og mestring",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Bygget med KI, fra idé til verktøy i bruk.",
+      "lenke": "https://hverdagslogg.vercel.app",
+      "lenketekst": "Prøv appen"
+    },
+    {
+      "id": "kompass",
+      "utvalgt": false,
+      "kategorier": [
+        "ki",
+        "laering"
+      ],
+      "tittel": "Kompetansekompasset",
+      "ingress": "Forslag til kompetansetiltak ut fra CV og noen korte spørsmål",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Du limer inn CV-en og svarer på spørsmål om mål. Tjenesten foreslår tiltak, og har en «Overrask meg»-knapp.",
+      "lenker": [
+        {
+          "tekst": "NITO",
+          "lenke": "https://kompetansekompasset.vercel.app/"
+        },
+        {
+          "tekst": "Tolletaten",
+          "lenke": "https://kompetanseror.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "beslutte",
+      "utvalgt": false,
+      "kategorier": [
+        "ki"
+      ],
+      "tittel": "beslutte.no",
+      "ingress": "Ta et valg fremfor å «vente og se»",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Beslutningsvegring er vår tids plage. Kom deg videre.",
+      "lenke": "https://beslutte.no",
+      "lenketekst": "Besøk beslutte.no"
+    },
+    {
+      "id": "innholdssjekk",
+      "utvalgt": false,
+      "kategorier": [
+        "ki"
+      ],
+      "tittel": "Innholdssjekk",
+      "ingress": "Verktøy for å beslutte om innhold skal publiseres på nettsider eller ei",
+      "sted": "Eget arbeid · 2026",
+      "tekst": "Store virksomheter sine ansattsider (intranett) utvikler seg ofte til villniss. Denne prototypen utforsket en steg-for-steg guide for den som skal publisere innhold internt.\n\nPrototypen ble omstendelig. Læring: Less is more.",
+      "lenke": "https://syreteksten.vercel.app/",
+      "lenketekst": "Prøv Innholdssjekk"
+    }
+  ]
+}
