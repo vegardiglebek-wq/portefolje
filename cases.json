@@ -210,7 +210,7 @@
     },
     {
       "id": "studenter",
-      "utvalgt": true,
+      "utvalgt": false,
       "kategorier": [
         "laering"
       ],
